@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "403753566672",
+    "project_id": "safestore-3157c",
+    "storage_bucket": "safestore-3157c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:403753566672:android:0b582f2f7d05459d71b9d5",
+        "android_client_info": {
+          "package_name": "com.example.safe_store"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6ERb4YGKO53WosKRrE6bkON9WTJ4coiI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
